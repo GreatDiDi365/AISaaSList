@@ -1,10 +1,58 @@
-# AISaaSList — AI & SaaS Tools Directory
+<div align="center">
 
-[![Featured on AISaaSList](https://www.aisaaslist.com/badge-light.svg)](https://www.aisaaslist.com/?utm_source=github&utm_medium=referral&utm_campaign=readme)
+<a href="https://www.aisaaslist.com/?utm_source=github&utm_medium=referral&utm_campaign=readme_banner">
+  <img src="./assets/banner.jpg" alt="AISaaSList — AI & SaaS Tools Directory" width="100%" />
+</a>
+
+<br />
+<br />
+
+# AISaaSList — AI & SaaS Tools Directory
 
 **Discover, compare, and launch the best AI tools, SaaS products, and developer software — filtered by pricing, platform, API availability, open source, and capabilities.**
 
-**[Visit AISaaSList](https://www.aisaaslist.com)** · **[Discover Tools](https://www.aisaaslist.com/discover)** · **[Categories](https://www.aisaaslist.com/categories)** · **[Rankings](https://www.aisaaslist.com/rankings)** · **[Deals](https://www.aisaaslist.com/deals)** · **[Blog](https://www.aisaaslist.com/blog)** · **[Submit a Tool](https://www.aisaaslist.com/submit)** · **[Listing Badges](https://www.aisaaslist.com/badges)** · **[Pricing](https://www.aisaaslist.com/pricing)**
+<p>
+  <a href="https://www.aisaaslist.com/?utm_source=github&utm_medium=referral&utm_campaign=readme">
+    <img src="https://img.shields.io/badge/Website-www.aisaaslist.com-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit AISaaSList" />
+  </a>
+  <a href="https://www.aisaaslist.com/categories">
+    <img src="https://img.shields.io/badge/Taxonomy-16%20Categories%20%C2%B7%2094%20Sub-18181B?style=for-the-badge" alt="16 Categories, 94 Subcategories" />
+  </a>
+  <a href="https://www.aisaaslist.com/submit">
+    <img src="https://img.shields.io/badge/Submit%20Tool-Free-15803D?style=for-the-badge" alt="Submit a Tool for Free" />
+  </a>
+  <a href="https://www.aisaaslist.com/deals">
+    <img src="https://img.shields.io/badge/Exclusive-Deals-4F46E5?style=for-the-badge" alt="AI & SaaS Deals" />
+  </a>
+  <a href="https://github.com/GreatDiDi365/AISaaSList/stargazers">
+    <img src="https://img.shields.io/github/stars/GreatDiDi365/AISaaSList?style=for-the-badge&color=818CF8&logo=github" alt="GitHub Stars" />
+  </a>
+  <a href="#license">
+    <img src="https://img.shields.io/badge/License-MIT-27272A?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="MIT License" />
+  </a>
+</p>
+
+<p>
+  <a href="https://www.aisaaslist.com"><strong>Website</strong></a> ·
+  <a href="https://www.aisaaslist.com/discover"><strong>Discover</strong></a> ·
+  <a href="https://www.aisaaslist.com/categories"><strong>Categories</strong></a> ·
+  <a href="https://www.aisaaslist.com/rankings"><strong>Rankings</strong></a> ·
+  <a href="https://www.aisaaslist.com/deals"><strong>Deals</strong></a> ·
+  <a href="https://www.aisaaslist.com/blog"><strong>Blog</strong></a> ·
+  <a href="https://www.aisaaslist.com/submit"><strong>Submit a Tool</strong></a> ·
+  <a href="https://www.aisaaslist.com/badges"><strong>Listing Badges</strong></a> ·
+  <a href="https://www.aisaaslist.com/pricing"><strong>Pricing</strong></a>
+</p>
+
+<a href="https://www.aisaaslist.com/?utm_source=github&utm_medium=referral&utm_campaign=readme_badge">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/badge-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/badge-light.svg" />
+    <img src="./assets/badge-light.svg" alt="Featured on AISaaSList" width="252" height="48" />
+  </picture>
+</a>
+
+</div>
 
 ---
 
@@ -49,24 +97,29 @@ Browse the entire catalog at **[www.aisaaslist.com/discover](https://www.aisaasl
 - **Sorting Options:** Editor's Pick, Most Upvoted, Top Rated, Most Visited, Newest
 
 **Quick Filtered Views:**
-- Free AI & SaaS Tools — https://www.aisaaslist.com/discover?pricing=free
-- Open Source Tools — https://www.aisaaslist.com/discover?oss=1
-- Tools with Public API — https://www.aisaaslist.com/discover?api=1
-- Self-Hosted Software — https://www.aisaaslist.com/discover?self_hosted=1
-- No Signup Required — https://www.aisaaslist.com/discover?no_signup=1
-- Verified Maker Tools — https://www.aisaaslist.com/discover?verified=1
-- Tools with Active Deals — https://www.aisaaslist.com/discover?has_deal=1
+
+<p>
+  <a href="https://www.aisaaslist.com/discover?pricing=free"><img src="https://img.shields.io/badge/Filter-Free%20Tools-18181B?style=flat-square&labelColor=6366F1" alt="Free Tools" /></a>
+  <a href="https://www.aisaaslist.com/discover?oss=1"><img src="https://img.shields.io/badge/Filter-Open%20Source-18181B?style=flat-square&labelColor=6366F1" alt="Open Source" /></a>
+  <a href="https://www.aisaaslist.com/discover?api=1"><img src="https://img.shields.io/badge/Filter-API%20Available-18181B?style=flat-square&labelColor=6366F1" alt="API Available" /></a>
+  <a href="https://www.aisaaslist.com/discover?self_hosted=1"><img src="https://img.shields.io/badge/Filter-Self--Hosted-18181B?style=flat-square&labelColor=6366F1" alt="Self-Hosted" /></a>
+  <a href="https://www.aisaaslist.com/discover?no_signup=1"><img src="https://img.shields.io/badge/Filter-No%20Signup-18181B?style=flat-square&labelColor=6366F1" alt="No Signup" /></a>
+  <a href="https://www.aisaaslist.com/discover?verified=1"><img src="https://img.shields.io/badge/Filter-Verified%20Maker-18181B?style=flat-square&labelColor=6366F1" alt="Verified Maker" /></a>
+  <a href="https://www.aisaaslist.com/discover?has_deal=1"><img src="https://img.shields.io/badge/Filter-Active%20Deals-18181B?style=flat-square&labelColor=6366F1" alt="Active Deals" /></a>
+</p>
 
 ### 2. Live Rankings & Leaderboards
 Compare top tools side by side on **[www.aisaaslist.com/rankings](https://www.aisaaslist.com/rankings)** across 7 real-time dimensions:
 
-- [Top Upvoted](https://www.aisaaslist.com/rankings?tab=upvotes) — `https://www.aisaaslist.com/rankings?tab=upvotes`
-- [Most Visited](https://www.aisaaslist.com/rankings?tab=clicks) — `https://www.aisaaslist.com/rankings?tab=clicks`
-- [Top Rated](https://www.aisaaslist.com/rankings?tab=rating) — `https://www.aisaaslist.com/rankings?tab=rating`
-- [Newest Releases](https://www.aisaaslist.com/rankings?tab=newest) — `https://www.aisaaslist.com/rankings?tab=newest`
-- [Best Free Tools](https://www.aisaaslist.com/rankings?tab=free) — `https://www.aisaaslist.com/rankings?tab=free`
-- [Open Source Leaderboard](https://www.aisaaslist.com/rankings?tab=open_source) — `https://www.aisaaslist.com/rankings?tab=open_source`
-- [API Tools Leaderboard](https://www.aisaaslist.com/rankings?tab=api) — `https://www.aisaaslist.com/rankings?tab=api`
+<p>
+  <a href="https://www.aisaaslist.com/rankings?tab=upvotes"><img src="https://img.shields.io/badge/Rankings-Top%20Upvoted-111113?style=flat-square&labelColor=4F46E5" alt="Top Upvoted" /></a>
+  <a href="https://www.aisaaslist.com/rankings?tab=clicks"><img src="https://img.shields.io/badge/Rankings-Most%20Visited-111113?style=flat-square&labelColor=4F46E5" alt="Most Visited" /></a>
+  <a href="https://www.aisaaslist.com/rankings?tab=rating"><img src="https://img.shields.io/badge/Rankings-Top%20Rated-111113?style=flat-square&labelColor=4F46E5" alt="Top Rated" /></a>
+  <a href="https://www.aisaaslist.com/rankings?tab=newest"><img src="https://img.shields.io/badge/Rankings-Newest-111113?style=flat-square&labelColor=4F46E5" alt="Newest" /></a>
+  <a href="https://www.aisaaslist.com/rankings?tab=free"><img src="https://img.shields.io/badge/Rankings-Best%20Free-111113?style=flat-square&labelColor=4F46E5" alt="Best Free" /></a>
+  <a href="https://www.aisaaslist.com/rankings?tab=open_source"><img src="https://img.shields.io/badge/Rankings-Open%20Source-111113?style=flat-square&labelColor=4F46E5" alt="Open Source" /></a>
+  <a href="https://www.aisaaslist.com/rankings?tab=api"><img src="https://img.shields.io/badge/Rankings-API%20Tools-111113?style=flat-square&labelColor=4F46E5" alt="API Tools" /></a>
+</p>
 
 ### 3. Rich Tool Profiles & Side-by-Side Alternatives
 Every approved tool receives a dedicated, SEO-structured listing page (`/tool/<slug>`) and comparison page (`/alternatives/<slug>`):
@@ -139,7 +192,11 @@ Every approved listing on AISaaSList is permanent with no recurring subscription
 
 ## Embed an AISaaSList Badge
 
-Customize your badge (Light or Dark theme, linked to your specific tool page) at **[www.aisaaslist.com/badges](https://www.aisaaslist.com/badges)**, or use the snippets below:
+Customize your badge (Light or Dark theme, linked to your specific tool page) at **[www.aisaaslist.com/badges](https://www.aisaaslist.com/badges)**:
+
+| Light Theme | Dark Theme |
+| :---: | :---: |
+| [![Featured on AISaaSList Light](./assets/badge-light.svg)](https://www.aisaaslist.com/badges) | [![Featured on AISaaSList Dark](./assets/badge-dark.svg)](https://www.aisaaslist.com/badges) |
 
 **HTML (Light):**
 ```html
@@ -159,6 +216,18 @@ Customize your badge (Light or Dark theme, linked to your specific tool page) at
 ```markdown
 [![Featured on AISaaSList](https://www.aisaaslist.com/badge-light.svg)](https://www.aisaaslist.com/?utm_source=badge&utm_medium=referral&utm_campaign=listing_badge)
 ```
+
+---
+
+## Star History
+
+<a href="https://star-history.com/#GreatDiDi365/AISaaSList&Date">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=GreatDiDi365/AISaaSList&type=Date&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=GreatDiDi365/AISaaSList&type=Date" />
+    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=GreatDiDi365/AISaaSList&type=Date" width="100%" />
+  </picture>
+</a>
 
 ---
 

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="252" height="48" viewBox="0 0 252 48" role="img" aria-label="Featured on AISaaSList">
+  <title>Featured on AISaaSList</title>
+  <defs>
+    <linearGradient id="asl-card-bg-dark" x1="0" y1="0" x2="0" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#151518"/>
+      <stop offset="100%" stop-color="#0B0B0D"/>
+    </linearGradient>
+    <linearGradient id="asl-tile-bg-dark" x1="8" y1="8" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#222228"/>
+      <stop offset="100%" stop-color="#131317"/>
+    </linearGradient>
+    <linearGradient id="asl-top-sheen-dark" x1="20" y1="0" x2="232" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="251" height="47" rx="10" fill="url(#asl-card-bg-dark)" stroke="#27272A"/>
+  <line x1="16" y1="1.25" x2="236" y2="1.25" stroke="url(#asl-top-sheen-dark)" stroke-width="1"/>
+
+  <g transform="translate(8 8)">
+    <rect width="32" height="32" rx="8" fill="url(#asl-tile-bg-dark)"/>
+    <rect x="0.5" y="0.5" width="31" height="31" rx="7.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.12"/>
+    <g transform="translate(3.08 2.88) scale(0.41)">
+      <path d="M28.5 14H36V42.5H52V50H28.5V31.2L19.35 50H11Z" fill="#FAFAFA"/>
+      <rect x="43" y="14" width="9" height="9" rx="2" fill="#818CF8"/>
+    </g>
+  </g>
+
+  <circle cx="53.5" cy="15.5" r="4.2" fill="#818CF8" fill-opacity="0.16"/>
+  <circle cx="53.5" cy="15.5" r="2.1" fill="#818CF8"/>
+  <text x="61.5" y="18.5" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="8.5" font-weight="600" letter-spacing="1.2" fill="#8E8E98">FEATURED ON</text>
+  <text x="51" y="36" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="16" letter-spacing="-0.35"><tspan font-weight="700" fill="#FAFAFA">AI</tspan><tspan font-weight="600" fill="#FAFAFA">SaaS</tspan><tspan font-weight="400" fill="#A1A1AA">List</tspan></text>
+
+  <line x1="175" y1="11" x2="175" y2="37" stroke="#27272A" stroke-width="1"/>
+
+  <text x="187" y="20" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8" font-weight="600" letter-spacing="0.85" fill="#8E8E98">AI · SAAS</text>
+  <text x="187" y="34" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="9.5" font-weight="600" letter-spacing="0.7" fill="#FAFAFA">INDEX</text>
+  <path d="M229.5 33L235.5 27M230.5 27H235.5V32" fill="none" stroke="#A1A1AA" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
